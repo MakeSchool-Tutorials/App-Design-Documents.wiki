@@ -8,7 +8,6 @@ This app will serve as a hub for movie enthusiasts allowing them to keep up with
 Users will open the app and browse a list of the most popular movies from the iTunes Store. Users can view details of each title and add their favorites to their wish list.
 ​
 # Technical
-​
 ## Models
 - `Movie` Core Data model
   - `thumbnailImage: UIImage`

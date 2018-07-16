@@ -41,8 +41,6 @@ Users will open the app and browse a list of the most popular movies from the iT
 - Set up Storyboard
   - UITabBarController
   - Two View Controllers
-​
-​
 - Layout `MovieTableViewCell`
 - Implement `Movie` model
 - Implement `NetworkingLayer`

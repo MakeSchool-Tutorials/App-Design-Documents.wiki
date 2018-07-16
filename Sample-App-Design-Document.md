@@ -34,9 +34,7 @@ Users will open the app and browse a list of the most popular movies from the iT
 - `ImageLayer` download and cache url images using Kingfisher
 ​
 # Weekly Milestone
-​
 ## Week 4 - Usable Build
-​
 - Set up Storyboard
   - UITabBarController
   - Two View Controllers
@@ -47,13 +45,11 @@ Users will open the app and browse a list of the most popular movies from the iT
 - Implement `DetailedMovieViewController`
 ​
 ## Week 5 - Add Features
-​
 - Implement `PersistenceLayer`
 - Implement `WishListTableViewController`
 - Implement adding movies to wish list from `DetailedMovieViewController`
 ​
 ## Week 6 - Polish
-​
 - Finalize layout and design for `DetailedMovieViewController`
 - Push to App store
  - App Description

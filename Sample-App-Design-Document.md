@@ -44,7 +44,7 @@ Users will open the app and browse a list of the most popular movies from the iT
 - Implement `PopularTableViewController`
 - Implement `DetailedMovieViewController`
 ​
-## Week 5 - Add Features
+## Week 5 - Finish Features
 - Implement `PersistenceLayer`
 - Implement `WishListTableViewController`
 - Implement adding movies to wish list from `DetailedMovieViewController`
